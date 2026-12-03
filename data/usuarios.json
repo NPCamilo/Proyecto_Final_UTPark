@@ -1,0 +1,27 @@
+[
+  {
+    "tipo": "ConductorUTP",
+    "nombre": "Estudiante Demo UTP",
+    "correo": "estudiante@utp.edu.co",
+    "vehiculos": [
+      {
+        "tipo": "Automovil",
+        "placa": "UTP456",
+        "modelo": "Chevrolet Spark GT",
+        "color": "Azul"
+      },
+      {
+        "tipo": "Motocicleta",
+        "placa": "UTP78D",
+        "modelo": "Yamaha FZ 150",
+        "color": "Negro"
+      }
+    ]
+  },
+  {
+    "tipo": "GuardaPorteria",
+    "nombre": "Guarda Portería Principal",
+    "correo": "porteria@utp.edu.co",
+    "codigo_turno": "T1-MAÑANA"
+  }
+]
